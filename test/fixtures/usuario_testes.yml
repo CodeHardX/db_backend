@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  nome: MyText
+  nascimento: 2025-09-04
+  login: MyText
+  password: MyText
+
+two:
+  nome: MyText
+  nascimento: 2025-09-04
+  login: MyText
+  password: MyText
